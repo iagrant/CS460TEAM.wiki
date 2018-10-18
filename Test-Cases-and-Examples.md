@@ -1,5 +1,6 @@
 # Test Cases
-
+## Test Case Folder
+[Test Cases](https://github.com/iagrant/CS460TEAM/Tests)
 ### Case 1:
 Showing the Lexical Analyzer Output
 #### Case 1a: Error when reading in a token
