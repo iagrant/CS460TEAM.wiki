@@ -17,13 +17,16 @@ This will build all of the files that are needed to run the compiler.
 ### Running the Compiler:  
 After the ``` make ``` command has been run, the binary is called ```fcc```.  
 ##### Console Debug Options:  
-* -i <inputfile> (Required) [This option specifies the input file that will be compiled.  
-* -o <outputfile> (Optional) [This option specifies a file that the debug output will be placed in. If none is specified, then the compiler defaults to output.txt]
-* -d [This option runs all of the debug options that are included with the compiler]
-* -dl [This option outputs all of the tokens that Flex finds in the source code to the terminal]
-* -dp [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
-* -ds [This option outputs all of the contents of the Symbol Table to the terminal.]
+* ```-i <inputfile>``` (Required) [This option specifies the input file that will be compiled.]
+* ```-o <outputfile>``` (Optional) [This option specifies a file that the debug output will be placed in. If none is specified, then the compiler defaults to output.txt]
+* ```-d``` [This option runs all of the debug options that are included with the compiler.]
+* ```-dl``` [This option outputs all of the tokens that Flex finds in the source code to the terminal.]
+* ```-dp``` [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
+* ```-ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
 
 ##### Source Code Debug Options:  
 These options allow certain places in the source code to have debugging options enabled and then disabled later in the code. They work by putting the flag on a line of source code to turn on that option and then placing another flag on a different line of source code to turn off the options. 
-* !!d 
+* ```!!d``` [This option runs all of the debug options that are included with the compiler.]
+* ```!!dl``` [This option outputs all of the tokens that Flex finds in the source code to the terminal.]
+* ```!!dp``` [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
+* ```!!ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
