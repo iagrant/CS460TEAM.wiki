@@ -6,11 +6,21 @@ Showing the Lexical Analyzer Output
 
 #### Case 1b: Correctly finding all tokens in a file
 
+#### Case 1c: Different Debug Flags
+
+#### Case 1d: Setting line number and column number
+
 ### Case 2:
 Showing the Parser Output
 #### Case 2a: Error in code that does not syntactically match the grammar
 
 #### Case 2b: Parsing a file correctly and outputting all of the productions
+
+#### Case 2c: Ability to toggle productions on and off inside the file
+
+#### Case 2d: Ability to output to a file
+
+#### Case 2e: Insert and Lookup mode in correct locations
 
 ### Case 3: 
 Showing the Symbol Table Output
@@ -19,3 +29,11 @@ Showing the Symbol Table Output
 #### Case 3b: Error: Redefinition of a previous variable
 
 #### Case 3c: Correctly Matching all of the variables and storing them 
+
+#### Case 3d: Searching for a Symbol in the Top Level
+
+#### Case 3e: Searching for a symbol and returning that level
+
+#### Case 3f: Pushing and Popping Levels on the Symbol Table
+
+#### Case 3g: The Table is a stack of BSTs
