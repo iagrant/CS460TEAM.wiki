@@ -6,5 +6,6 @@ Made for: University of Nevada, Reno CS 460 Compiler Construction
 # Table of Contents: 
 1. [Directions to Run](https://github.com/iagrant/CS460TEAM/wiki/Directions)
 2. [Source Code](https://github.com/iagrant/CS460TEAM/wiki/Source-Code)
+3. [Test Cases](https://github.com/iagrant/CS460TEAM/wiki/Test-Cases-and-Examples)
 
 
