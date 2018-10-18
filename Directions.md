@@ -32,4 +32,19 @@ These options allow certain places in the source code to have debugging options 
 * ```!!ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
 
 ##### Example Usage:
+This example has an input file called foo.c and an output file called
+fooOuput.txt
+```
+./fcc -i foo.c -o fooOuput.txt
+```
+This example has an input file called bar.c and prints out all of the tokens
+that are matched.
+```
+./fcc -i bar.c -dl
 
+```
+This example has an input file called foo.c and prints out all productions and
+the contents of the symbol table.
+```
+./fcc -i foo.c -dp -ds
+```
