@@ -1,9 +1,6 @@
-Welcome to the Semantics Group's wiki!
-
-Fred C Compiler 
-
-Made by: Ian Grant, Jared Knutson, and Clayton Franklin
-
+Welcome to the Semantics Group's wiki!  
+Fred C Compiler  
+Made by: Ian Grant, Jared Knutson, and Clayton Franklin  
 Made for: University of Nevada, Reno CS 460 Compiler Construction 
 
 # Table of Contents: 
