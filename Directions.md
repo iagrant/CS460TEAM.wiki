@@ -8,7 +8,7 @@ Then download the project files from GitHub in the terminal by running:
 ```
 git clone https://github.com/iagrant/CS460TEAM
 ```
-Once all of the files have downloaded, cd into the directory that you cloned the files into and run:
+Once all of the files have downloaded, cd into the folder called ```src``` that you cloned the files into and run:
 ```
 make
 ```
