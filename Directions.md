@@ -30,3 +30,6 @@ These options allow certain places in the source code to have debugging options 
 * ```!!dl``` [This option outputs all of the tokens that Flex finds in the source code to the terminal.]
 * ```!!dp``` [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
 * ```!!ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
+
+##### Example Usage:
+
