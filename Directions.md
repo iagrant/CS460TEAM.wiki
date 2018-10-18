@@ -15,4 +15,9 @@ make
 This will build all of the files that are needed to run the compiler.  
 
 To run the compiler:  
-After the ``` make ``` 
+After the ``` make ``` command has been run, the binary is called ```fcc```.  
+The options to run the compiler include:  
+* -i <inputfile> (Required) [This option specifies the input file that will be compiled.  
+* -o <outputfile> (Optional) [This option specifies a file that the debug output will be placed in. If none is specified, then the compiler defaults to output.txt]
+* -d [This option runs all of the debug options that are included with the compiler]
+* -dl [This option 
