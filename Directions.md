@@ -1,5 +1,9 @@
 # Directions to Run FCC
 ### Installing Dependencies  
+GCC/G++ and make are required to run this program. They should be installed already on most Linux Distributions. If they are not:
+```
+sudo apt install make g++ gcc
+```
 Flex and Bison are the main programs that generate the Lexical Analyzer and the Bottom Up Parser. To install these on Linux run:
 ```
 sudo apt install flex bison
