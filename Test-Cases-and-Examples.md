@@ -9,8 +9,9 @@ Showing the Lexical Analyzer Output
 ![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502698365239164928/Lex_Errors.png)
 #### Case 1b: Correctly finding all tokens in a file
 
-#### Case 1c: Different Debug Flags
-
+#### Case 1c: Source Code Debug Flags
+Ran with the command ```./fcc -i tests/input -o out```
+![Lexer Source Debug Flags](https://media.discordapp.net/attachments/483816542694539264/502710549843410944/Screenshot_from_2018-10-18_22-12-18.png)
 
 ### Case 2:
 Showing the Parser Output
@@ -31,7 +32,7 @@ Showing the Symbol Table Output
 #### Case 3a: Warning: Shadowing a variable
 
 #### Case 3b: Error: Redefinition of a previous variable
-
+![Redefinition Error]()
 #### Case 3c: Correctly Matching all of the variables and storing them 
 
 #### Case 3d: Searching for a Symbol in the Top Level
