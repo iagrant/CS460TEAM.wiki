@@ -1,2 +1,2 @@
 # Source Code
-The source code for FCC can be found in the main page in this repository at [Main Page](https://github.com/iagrant/CS460TEAM) in the src folder. Click on that folder and then clone that folder onto your local machine. Look at the directions page [Directions](https://github.com/iagrant/CS460TEAM/wiki/Directions) for information on how to build and run the compiler.
+The source code for FCC can be found in the main page in this repository at [Main Page](https://github.com/iagrant/CS460TEAM/tree/master/src) in the src folder. Click on that folder and then clone that folder onto your local machine. Look at the directions page [Directions](https://github.com/iagrant/CS460TEAM/wiki/Directions) for information on how to build and run the compiler.
