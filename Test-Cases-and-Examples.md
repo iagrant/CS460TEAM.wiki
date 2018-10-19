@@ -1,6 +1,6 @@
 # Test Cases
 ## Test Case Folder
-[Test Cases](https://github.com/iagrant/CS460TEAM/Tests)
+[Test Cases](https://github.com/iagrant/CS460TEAM/src/tests)
 ## Compiling: 
 ![Alt Text](https://media.discordapp.net/attachments/483816542694539264/502692439685988353/compilationProof.png)
 ### Case 1:
