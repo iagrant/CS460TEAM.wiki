@@ -6,7 +6,7 @@
 ### Case 1:
 Showing the Lexical Analyzer Output
 #### Case 1a: Error when reading in a token and Setting line number and column number
-![Lexical Analyzer Error] fix me
+![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502698365239164928/Lex_Errors.png)
 #### Case 1b: Correctly finding all tokens in a file
 
 #### Case 1c: Source Code Debug Flags
