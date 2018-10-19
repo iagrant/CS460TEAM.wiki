@@ -44,4 +44,4 @@ Showing the Symbol Table Output
 #### Case 3g: The Table is a stack of BSTs
 
 #### Case 3h: Write Symbol Table to File
-![printSymbolTableToFile](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/printSymbolTableToFile.png)
+![printSymbolTableToFile](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/betterPrintToFile.png)
