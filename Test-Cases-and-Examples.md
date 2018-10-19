@@ -21,7 +21,8 @@ Source code where the parsing error occured:
 ![Parser Error Source Code](https://media.discordapp.net/attachments/483816542694539264/502703043356262410/Parser_Error_Source_Code.png)
 #### Case 2b: Parsing a file correctly and outputting all of the productions
 
-#### Case 2c: Ability to toggle productions on and off inside the file
+#### Case 2c: Ability to toggle productions on and off inside the file  
+Ran with the command ```./fcc -i tests/input -o out```
 ![Parser Print in File](https://cdn.discordapp.com/attachments/483816542694539264/502716614182174730/dp.png)
 #### Case 2d: Ability to output to a file
 
