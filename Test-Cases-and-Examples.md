@@ -5,13 +5,12 @@
 ![Alt Text](https://media.discordapp.net/attachments/483816542694539264/502692439685988353/compilationProof.png)
 ### Case 1:
 Showing the Lexical Analyzer Output
-#### Case 1a: Error when reading in a token
+#### Case 1a: Error when reading in a token and Setting line number and column number
 ![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502698365239164928/Lex_Errors.png)
 #### Case 1b: Correctly finding all tokens in a file
 
 #### Case 1c: Different Debug Flags
 
-#### Case 1d: Setting line number and column number
 
 ### Case 2:
 Showing the Parser Output
