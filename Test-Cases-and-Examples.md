@@ -8,7 +8,7 @@ Showing the Lexical Analyzer Output
 #### Case 1a: Error when reading in a token and Setting line number and column number
 ![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502698365239164928/Lex_Errors.png)
 #### Case 1b: Correctly finding all tokens in a file
-
+![Scanning Correctly](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/Scanning%20Correctly.png)
 #### Case 1c: Source Code Debug Flags
 Ran with the command ```./fcc -i tests/input -o out```
 ![Lexer Source Debug Flags](https://cdn.discordapp.com/attachments/483816542694539264/502716617403138058/dl.png)
