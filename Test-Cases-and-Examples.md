@@ -6,7 +6,7 @@
 ### Case 1:
 Showing the Lexical Analyzer Output
 #### Case 1a: Error when reading in a token and Setting line number and column number
-![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502698365239164928/Lex_Errors.png)
+![Lexical Analyzer Error](https://cdn.discordapp.com/attachments/483816542694539264/502716617403138058/dl.png)
 #### Case 1b: Correctly finding all tokens in a file
 
 #### Case 1c: Source Code Debug Flags
@@ -22,7 +22,7 @@ Source code where the parsing error occured:
 #### Case 2b: Parsing a file correctly and outputting all of the productions
 
 #### Case 2c: Ability to toggle productions on and off inside the file
-
+![Parser Print in File](https://cdn.discordapp.com/attachments/483816542694539264/502716614182174730/dp.png)
 #### Case 2d: Ability to output to a file
 
 #### Case 2e: Insert and Lookup mode in correct locations
