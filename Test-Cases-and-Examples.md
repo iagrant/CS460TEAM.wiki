@@ -32,7 +32,7 @@ Showing the Symbol Table Output
 #### Case 3a: Warning: Shadowing a variable
 ![Shadowing](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/shadowing.png)
 #### Case 3b: Error: Redefinition of a previous variable
-![Redefinition Error]()
+![Redefinition Error](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/reDef.png)
 #### Case 3c: Correctly Matching all of the variables and storing them 
 
 #### Case 3d: Searching for a Symbol in the Top Level
