@@ -30,7 +30,7 @@ Ran with the command ```./fcc -i tests/input -o out```
 ### Case 3: 
 Showing the Symbol Table Output
 #### Case 3a: Warning: Shadowing a variable
-
+![Shadowing](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/shadowing.png)
 #### Case 3b: Error: Redefinition of a previous variable
 ![Redefinition Error]()
 #### Case 3c: Correctly Matching all of the variables and storing them 
