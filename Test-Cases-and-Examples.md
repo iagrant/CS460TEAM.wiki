@@ -17,7 +17,7 @@ Showing the Parser Output
 #### Case 2a: Error in code that does not syntactically match the grammar
 ![Parser Error](https://cdn.discordapp.com/attachments/483816542694539264/502701902564425748/Parser_Error.png)
 Source code where the parsing error occured:
-![Parser Error Source Code](https://cdn.discordapp.com/attachments/483816542694539264/502701906448351247/Parser_Error_Source_Code.png)
+![Parser Error Source Code](https://media.discordapp.net/attachments/483816542694539264/502703043356262410/Parser_Error_Source_Code.png)
 #### Case 2b: Parsing a file correctly and outputting all of the productions
 
 #### Case 2c: Ability to toggle productions on and off inside the file
