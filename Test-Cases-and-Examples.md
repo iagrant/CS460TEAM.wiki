@@ -19,13 +19,11 @@ Showing the Parser Output
 Source code where the parsing error occured:
 ![Parser Error Source Code](https://media.discordapp.net/attachments/483816542694539264/502703043356262410/Parser_Error_Source_Code.png)
 #### Case 2b: Parsing a file correctly and outputting all of the productions
-
+Ran with the command ```./fcc -i tests/input -dp```
+![Parsing Correctly](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/Parsing%20Correctly.png)
 #### Case 2c: Ability to toggle productions on and off inside the file  
 Ran with the command ```./fcc -i tests/input -o out```
 ![Parser Print in File](https://cdn.discordapp.com/attachments/483816542694539264/502716614182174730/dp.png)
-#### Case 2d: Ability to output to a file
-
-#### Case 2e: Insert and Lookup mode in correct locations
 
 ### Case 3: 
 Showing the Symbol Table Output
@@ -33,15 +31,7 @@ Showing the Symbol Table Output
 ![Shadowing](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/shadowing.png)
 #### Case 3b: Error: Redefinition of a previous variable
 ![Redefinition Error](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/reDef.png)
-#### Case 3c: Correctly Matching all of the variables and storing them 
-
-#### Case 3d: Searching for a Symbol in the Top Level
-
-#### Case 3e: Searching for a symbol and returning that level
-
-#### Case 3f: Pushing and Popping Levels on the Symbol Table
+#### Case 3c: Pushing and Popping Levels on the Symbol Table
 ![STPushPop](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/symbolTablePushPop.png)
-#### Case 3g: The Table is a stack of BSTs
-
-#### Case 3h: Write Symbol Table to File
+#### Case 3d: Write Symbol Table to File
 ![printSymbolTableToFile](https://github.com/iagrant/CS460TEAM/blob/master/wiki-images/printSTtoFIle.png)
