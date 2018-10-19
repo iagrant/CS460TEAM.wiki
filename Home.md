@@ -1,5 +1,5 @@
 Welcome to the Semantics Group's wiki!  
-Fred C Compiler  
+Project: Fred C Compiler  
 Made by: Ian Grant, Jared Knutson, and Clayton Franklin  
 Made for: University of Nevada, Reno CS 460 Compiler Construction  
 Date of Latest Revision: October 19, 2018 
