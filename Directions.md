@@ -51,3 +51,12 @@ the contents of the symbol table.
 ```
 ./fcc -i foo.c -dp -ds
 ```
+This example shows how to use GraphViz output option
+```
+./fcc -i foo.c -dg
+```
+In order to view the graph representation for the AST run:
+```
+make graph
+```
+This command will output a file named ASTnode.png. Open this file to view the graph representation.
