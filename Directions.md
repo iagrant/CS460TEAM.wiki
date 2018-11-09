@@ -27,10 +27,10 @@ After the ``` make ``` command has been run, the binary is called ```fcc```.
 * ```-dl``` [This option outputs all of the tokens that Flex finds in the source code to the terminal.]
 * ```-dp``` [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
 * ```-ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
+* ```-dg``` [This option outputs all of the code to make a Graphviz representation of the AST.]
 
 ##### Source Code Debug Options:  
 These options allow certain places in the source code to have debugging options enabled and then disabled later in the code. They work by putting the flag on a line of source code to turn on that option and then placing another flag on a different line of source code to turn off the options. 
-* ```!!d``` [This option runs all of the debug options that are included with the compiler.]
 * ```!!dl``` [This option outputs all of the tokens that Flex finds in the source code to the terminal.]
 * ```!!dp``` [This option outputs all of the productions that Yacc uses when it is parsing the source code to the terminal.]
 * ```!!ds``` [This option outputs all of the contents of the Symbol Table to the terminal.]
