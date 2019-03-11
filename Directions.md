@@ -30,11 +30,11 @@ After the ``` make ``` command has been run, the binary is called ```fcc```.
 * ```-dg``` [This option outputs all of the code to make a Graphviz representation of the AST.]
 
 After the compiler has been run:
-``` cd output ```
-``` spim ```
-``` load "output.s" ```
-``` load "print.asm" ```
-``` run ```
+* ``` cd output ```
+* ``` spim ```
+* ``` load "output.s" ```
+* ``` load "print.asm" ```
+* ``` run ```
 
 ##### Source Code Debug Options:  
 These options allow certain places in the source code to have debugging options enabled and then disabled later in the code. They work by putting the flag on a line of source code to turn on that option and then placing another flag on a different line of source code to turn off the options. 
